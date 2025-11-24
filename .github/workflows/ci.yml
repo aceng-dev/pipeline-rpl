@@ -28,4 +28,4 @@ jobs:
         run: ./vendor/bin/pint --test
 
       - name: Run PHPUnit tests
-        run: php artisan test --no-interaction --stop-on-failure
+        run: php artisan test --verbose
